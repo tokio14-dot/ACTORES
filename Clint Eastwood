@@ -13,7 +13,7 @@ https://ok.ru/video/17404561132200
 #EXhttps://ok.ru/video/17404649474728
 
 
-TINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/jcfEqKdWF1zeyvECPqp3mkWLct2.jpg",Million Dollar Baby (2004)
+#ETINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/jcfEqKdWF1zeyvECPqp3mkWLct2.jpg",Million Dollar Baby (2004)
 https://ok.ru/video/17422500104872
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/7Yo1pjc3cTqPZw8DQAQ8UbkbMEA.jpg",Banderas de nuestros padres (2006)
@@ -33,6 +33,10 @@ https://ok.ru/video/17397166967464
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/qPRvHiB4y6eZ42khOYn0l7zxLrP.jpg", impacto subito (1983)
 https://ok.ru/video/17397138393768
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/5wRKjXMuHJhK3usSEVS0XZW9aER.jpg",The Enforcer (1976)
+https://ok.ru/video/17381663312552
+
 
 
 
