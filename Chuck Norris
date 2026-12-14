@@ -15,8 +15,8 @@ https://ok.ru/video/11835617118900
 
 #EXTINF:-1 tvg-logo="",El Hombre del Presidente (2000)
 
-#EXTINF:-1 tvg-logo="",Logan's War: Bound by Honor (1998)
-
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/6d0bSSHFi4tBpX1abJ0SDxklopU.jpg",Logan's War: Bound by Honor (1998)
+https://ok.ru/video/10516875774644
 #EXTINF:-1 tvg-logo="",El Guerrero del Bosque (1996)
 
 #EXTINF:-1 tvg-logo="",Top Dog (1995)
@@ -25,12 +25,14 @@ https://ok.ru/video/11835617118900
 
 #EXTINF:-1 tvg-logo="",Juntos para Vencer (1992)
 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/p4n2gLg7Iqko72GMJwfaHHCdVg4.jpg",compañeros (1992)
+https://ok.ru/video/10323206081204
 #EXTINF:-1 tvg-logo="",El Ganador (1991)
 
 #EXTINF:-1 tvg-logo="",Delta Force 2 (1990)
 
-#EXTINF:-1 tvg-logo="",El Héroe y el Terror (1988)
-
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/m5CV4VfGNoasmBahXbYBVCMufzU.jpg",El Héroe y el Terror (1988)
+https://ok.ru/video/10323206408884
 #EXTINF:-1 tvg-logo="",Braddock: Desaparecido en Acción III (1988)
 
 #EXTINF:-1 tvg-logo="",Fuerza Delta (1986)
@@ -49,6 +51,8 @@ https://ok.ru/video/1135114717834
 
 #EXTINF:-1 tvg-logo="",Marcado para Morir (1982)
 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/qxgnOTYsZGa8N823NvhRBWA5hEC.jpg",Furia silenciosa (1982)
+https://ok.ru/video/10323206474420
 #EXTINF:-1 tvg-logo="",Venganza Forzada (1982)
 
 #EXTINF:-1 tvg-logo="",Ojo por Ojo (1981)
@@ -59,8 +63,8 @@ https://ok.ru/video/1135114717834
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/yPnhOgfWxjHOZbBEnbRgB0bNUYA.jpg",Los Valientes Visten de Negro (1978)
 https://ok.ru/video/8499520801516
-#EXTINF:-1 tvg-logo="",Breaker! Breaker! (1977)
-
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/qeFIovY1yx53JaTAMS0fBrvpc2D.jpg",Breaker! Breaker! (1977)
+https://ok.ru/video/11819072293556
 #EXTINF:-1 tvg-logo="",El Furor del Dragón (1972)
 
 
