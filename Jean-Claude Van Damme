@@ -54,6 +54,9 @@ https://ok.ru/video/7117667371700
 
 #EXTINF:-1 tvg-logo="", Knock Off (1998)
 
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/in5AOALu6hnRUSJj1N6iJGVBSOt.jpg",complot en hon kong (1998)
+https://ok.ru/video/5083208288948
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/8PuiRr1nU0YTRwKgqZRel6bBJUU.jpg",legionario (1998)
 https://ok.ru/video/7464287210164
 #EXTINF:-1 tvg-logo="", Doble equipo (1997)
@@ -66,16 +69,16 @@ https://ok.ru/video/7464287210164
 
 #EXTINF:-1 tvg-logo="", Street Fighter (1994)
 
-#EXTINF:-1 tvg-logo="", Objetivo mortal (1993)
-
-#EXTINF:-1 tvg-logo="", Sin escape (1993)
-
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/r5KpNrp8jPaNTkyENgQ9aPrM20V.jpg", Objetivo mortal (1993)
+https://ok.ru/video/6080162302644
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/1m7Md2MUef2PyAwYT5Z94AbEC5u.jpg", Sin escape (1993)
+https://ok.ru/video/6361123850932
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/7tDZYNUejzSMyO109PTPZLb4yhi.jpg", Soldado universal (1992)
 https://ok.ru/video/6918363876020
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/3BHNvMrF45QmEQNhQ8RP4OwDqSu.jpg", Doble impacto (1991)
 https://ok.ru/video/7602273847988
-#EXTINF:-1 tvg-logo="", Corazón de león (1990)
-
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/6Np4O3yyzVotZuv0g4Wego3E2zK.jpg", Corazón de león (1990)
+https://ok.ru/video/6087211223732
 #EXTINF:-1 tvg-logo="", Kickboxer (1989)
 
 
