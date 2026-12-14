@@ -10,14 +10,17 @@
 
 #EXTINF:-1 tvg-logo="", Mátalos a todos (2017)
 
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/4Gaq1xOwSzcBs3IbdMRmiOXiJX4.jpg",sed de venganza (2017)
+https://ok.ru/video/7602273847988
 #EXTINF:-1 tvg-logo="", Kung Fu Panda 3 (2016)
 
 #EXTINF:-1 tvg-logo="", El hombre de los panqueques (2015)
 
 #EXTINF:-1 tvg-logo="", Enemigos más cercanos (2013)
 
-#EXTINF:-1 tvg-logo="", 6 balas (2012)
-
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/1ArlTk9TosvIJVmy9fwpD9XFRkw.jpg", 6 balas (2012)
+https://ok.ru/video/7206373231284
 #EXTINF:-1 tvg-logo="", Ojos de dragón (2012)
 
 #EXTINF:-1 tvg-logo="", Juegos de asesinato (2011)
@@ -26,8 +29,8 @@
 
 #EXTINF:-1 tvg-logo="", Camino de águila (2010)
 
-#EXTINF:-1 tvg-logo="", Soldado universal: Regeneración (2009)
-
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/mS6nV0tWZTa8pqCfchomQw3ai42.jpg", Soldado universal: Regeneración (2009)
+https://ok.ru/video/7008329992884
 #EXTINF:-1 tvg-logo="", JCVD (2008)
 
 #EXTINF:-1 tvg-logo="", Hasta el límite (2008)
@@ -40,6 +43,9 @@
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/fnSUGK0q4fD5fvNZysR7UZwk7HZ.jpg", el tren de la muerte (2002)
 https://ok.ru/video/11835837123252
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/q8PMtQ5pP7BGVACd3mBRIR9STI3.jpg",la orden de la muerte (2001)
+https://ok.ru/video/7117667371700
 #EXTINF:-1 tvg-logo="", La hermandad (2001)
 
 #EXTINF:-1 tvg-logo="", Replicant (2001)
@@ -48,6 +54,8 @@ https://ok.ru/video/11835837123252
 
 #EXTINF:-1 tvg-logo="", Knock Off (1998)
 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/8PuiRr1nU0YTRwKgqZRel6bBJUU.jpg",legionario (1998)
+https://ok.ru/video/7464287210164
 #EXTINF:-1 tvg-logo="", Doble equipo (1997)
 
 #EXTINF:-1 tvg-logo="", Riesgo máximo (1996)
@@ -62,17 +70,24 @@ https://ok.ru/video/11835837123252
 
 #EXTINF:-1 tvg-logo="", Sin escape (1993)
 
-#EXTINF:-1 tvg-logo="", Soldado universal (1992)
-
-#EXTINF:-1 tvg-logo="", Doble impacto (1991)
-
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/7tDZYNUejzSMyO109PTPZLb4yhi.jpg", Soldado universal (1992)
+https://ok.ru/video/6918363876020
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/3BHNvMrF45QmEQNhQ8RP4OwDqSu.jpg", Doble impacto (1991)
+https://ok.ru/video/7602273847988
 #EXTINF:-1 tvg-logo="", Corazón de león (1990)
 
 #EXTINF:-1 tvg-logo="", Kickboxer (1989)
 
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/vgOFZHSsixKjWPWNH3iot6cbEMY.jpg", Cyborg (1989)
+https://ok.ru/video/6919136217780
 #EXTINF:-1 tvg-logo="", Deporte sangriento (1988)
 
 #EXTINF:-1 tvg-logo="", No Retreat, No Surrender 2 (1987)
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/sMSPeec7sDXl0JBvCtJtVThbIP.jpg",No Retreat, No Surrender (1086)
+https://ok.ru/video/6523860880052
+
 
 
 
