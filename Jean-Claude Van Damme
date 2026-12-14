@@ -19,6 +19,9 @@ https://ok.ru/video/7602273847988
 
 #EXTINF:-1 tvg-logo="", Enemigos más cercanos (2013)
 
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/1rvsmRHfjIalt2LBDrEkyKFOQgo.jpg",calle en guerra (2013)
+https://ok.ru/video/4893665594036
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/1ArlTk9TosvIJVmy9fwpD9XFRkw.jpg", 6 balas (2012)
 https://ok.ru/video/7206373231284
 #EXTINF:-1 tvg-logo="", Ojos de dragón (2012)
@@ -35,12 +38,14 @@ https://ok.ru/video/7008329992884
 
 #EXTINF:-1 tvg-logo="", Hasta el límite (2008)
 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/tF0LFedLsJZ0v7dApIgCw9kjAA8.jpg",Desafío a la muerte (2007)
+https://ok.ru/video/4655863237300
 #EXTINF:-1 tvg-logo="", The Hard Corps (2006)
 
-#EXTINF:-1 tvg-logo="", Estela de muerte (2004)
-
-#EXTINF:-1 tvg-logo="", En el infierno (2003)
-
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/tAvSRDccF89AzCAsYnLpTiPN2mB.jpg", Estela de muerte (2004)
+https://ok.ru/video/3956694846132
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/vE2fYcP07fbIHoouATNErRQuNrw.jpg", En el infierno (2003)
+https://ok.ru/video/3976988854964
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/fnSUGK0q4fD5fvNZysR7UZwk7HZ.jpg", el tren de la muerte (2002)
 https://ok.ru/video/11835837123252
 
@@ -48,8 +53,8 @@ https://ok.ru/video/11835837123252
 https://ok.ru/video/7117667371700
 #EXTINF:-1 tvg-logo="", La hermandad (2001)
 
-#EXTINF:-1 tvg-logo="", Replicant (2001)
-
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/dZRRTAZyrQr4pnv15h81Dd2K4NT.jpg", Replicant (2001)
+https://ok.ru/video/4280923458228
 #EXTINF:-1 tvg-logo="", Soldado universal: El regreso (1999)
 
 #EXTINF:-1 tvg-logo="", Knock Off (1998)
@@ -61,14 +66,14 @@ https://ok.ru/video/5083208288948
 https://ok.ru/video/7464287210164
 #EXTINF:-1 tvg-logo="", Doble equipo (1997)
 
-#EXTINF:-1 tvg-logo="", Riesgo máximo (1996)
-
-#EXTINF:-1 tvg-logo="", La búsqueda (1996)
-
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/7ftiZZlReBD9xqorLyPLKkQsgga.jpg", Riesgo máximo (1996)
+https://ok.ru/video/5054932454068
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/7T5SrR5O30BsL2KUGoe9a3svASX.jpg", La búsqueda (1996)
+https://ok.ru/video/3987725224628
 #EXTINF:-1 tvg-logo="", Muerte súbita (1995)
 
-#EXTINF:-1 tvg-logo="", Street Fighter (1994)
-
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/vDdpDe8whJ87sruwBodyXuP14cz.jpg", Street Fighter (1994)
+https://ok.ru/video/4893664479924
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/r5KpNrp8jPaNTkyENgQ9aPrM20V.jpg", Objetivo mortal (1993)
 https://ok.ru/video/6080162302644
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/1m7Md2MUef2PyAwYT5Z94AbEC5u.jpg", Sin escape (1993)
